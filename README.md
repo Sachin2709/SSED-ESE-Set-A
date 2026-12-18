@@ -8,7 +8,7 @@
 | **University Roll Number** | `2400291520206` |
 | **Docker Hub Username** | `sachin0927` |
 | **Forked GitHub Repository** | https://github.com/Sachin2709/SSED-ESE-Set-A |
-| **Pull Request URL** | `<PR_LINK_PLACEHOLDER>` |
+| **Pull Request URL** | https://github.com/atindeRR/SSED-ESE-Set-A/pull/72 |
 
 ---
 
